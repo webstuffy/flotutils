@@ -13,3 +13,4 @@ int main()
   std::string prop = ini::getValue("section", "key", ["fallback"])
 }
 ```
+_more to be added later_
